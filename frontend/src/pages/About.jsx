@@ -164,7 +164,7 @@ const About = () => {
                 <div className="connector"></div>
                 <div className="node"></div>
                 <div className="card">
-                  <h2>{milestone.number}. {milestone.title}</h2>
+                  <h2>{milestone.title}</h2>
                   <p>{milestone.description}</p>
                 </div>
               </div>
