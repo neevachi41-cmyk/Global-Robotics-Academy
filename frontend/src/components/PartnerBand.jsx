@@ -48,8 +48,8 @@ const PartnerBand = () => {
           }
         `}
       </style>
-      <div className="wrap" style={{ padding: 'clamp(30px, 5vw, 60px) clamp(16px, 2.5vw, 20px)' }}>
-        <div style={{ textAlign: 'left', marginBottom: 'clamp(30px, 5vw, 50px)' }}>
+      <div className="wrap">
+        <div style={{ textAlign: 'left', marginBottom: 'clamp(24px, 4vw, 44px)' }}>
           <h2 style={{ 
             color: '#12181c',
             fontSize: 'var(--font-size-4xl)',

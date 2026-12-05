@@ -17,8 +17,8 @@ const Pathway = () => {
   };
 
   return (
-    <section className="roadmap-section" style={{ minHeight: '100vh', maxHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-      <div className="roadmap-container" style={{ height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <section className="roadmap-section">
+      <div className="roadmap-container">
         <div className="hero">
           <h1 style={{ fontSize: 'var(--font-size-4xl)', fontWeight: '800', lineHeight: '1.1', color: '#12181c' }}>FROM FIRST BUILD<br/>TO COMPETITION DAY.</h1>
           <p className="hero-copy" style={{ fontSize: 'var(--font-size-base)', lineHeight: '1.6', color: '#5a6067' }}>

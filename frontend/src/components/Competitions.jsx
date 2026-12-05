@@ -61,15 +61,9 @@ const Competitions = ({ showAllCompetitions = false }) => {
   };
 
   return (
-    <section className="competitions" id="competitions" style={{ 
-      minHeight: 'auto',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'center',
-      padding: 'clamp(40px, 8vw, 80px) 0'
-    }}>
-      <div className="wrap" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-        <div className="competitions-layout" style={{ display: 'flex', flexDirection: 'column', gap: 'clamp(30px, 5vw, 60px)' }}>
+    <section className={`competitions ${showAllCompetitions ? 'competitions-all' : ''}`} id="competitions">
+      <div className="wrap">
+        <div className="competitions-layout" style={{ display: 'flex', flexDirection: 'column', gap: 'clamp(24px, 4vw, 48px)' }}>
           <div className="competitions-text">
             <h2 style={{ 
               color: '#12181c',
@@ -85,13 +79,7 @@ const Competitions = ({ showAllCompetitions = false }) => {
             )}
           </div>
           <div className="competitions-grid">
-            <div className="comp-grid" style={{ 
-              display: 'grid', 
-              gridTemplateColumns: 'repeat(4, 1fr)', 
-              gridAutoFlow: 'row',
-              gap: '24px',
-              width: '100%'
-            }}>
+            <div className="comp-grid">
               {competitions.slice(0, 8).map((competition, index) => (
                 <div className={`comp-card ${visibleCards.has(index) ? 'visible' : ''}`} key={index} data-index={index}>
                   {competition.image && (

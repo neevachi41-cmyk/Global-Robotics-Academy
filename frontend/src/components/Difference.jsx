@@ -3,15 +3,8 @@ import React from 'react';
 const Difference = () => {
 
   return (
-    <section className="difference" style={{ 
-      minHeight: '100vh',
-      maxHeight: '100vh',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'center',
-      padding: '40px 0'
-    }}>
-      <div className="wrap diff-grid" style={{ height: '100%', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 'clamp(30px, 5vw, 60px)', alignItems: 'center' }}>
+    <section className="difference">
+      <div className="wrap diff-grid">
         <div style={{ textAlign: 'left' }}>
           <h2 style={{ 
             color: '#12181c',

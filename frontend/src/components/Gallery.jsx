@@ -68,15 +68,8 @@ const Gallery = () => {
   };
 
   return (
-    <section className="gallery" id="gallery" style={{ 
-      minHeight: 'auto',
-      maxHeight: 'none',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'center',
-      padding: 'clamp(40px, 8vw, 80px) 0'
-    }}>
-      <div className="wrap" style={{ height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <section className="gallery" id="gallery">
+      <div className="wrap">
         <div className="gallery-top" style={{ textAlign: 'left' }}>
           <div>
             <h2 style={{ 
@@ -118,25 +111,9 @@ const Gallery = () => {
           <div
             ref={galleryRef}
             className="gallery-grid"
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
-              gap: 'clamp(16px, 3vw, 24px)',
-              paddingBottom: '20px',
-              scrollBehavior: 'smooth',
-              scrollbarWidth: 'none',
-              msOverflowStyle: 'none',
-              flex: 1,
-              paddingLeft: '0',
-              width: '100%',
-              maxWidth: '100%'
-            }}
           >
             {galleryItems.map((item, index) => (
-              <div className={`gallery-card ${visibleCards.has(index) ? 'visible' : ''}`} key={index} data-index={index} style={{
-                minWidth: '280px',
-                maxWidth: '100%'
-              }}>
+              <div className={`gallery-card ${visibleCards.has(index) ? 'visible' : ''}`} key={index} data-index={index}>
                 <div className="gallery-thumb" style={{
                   height: '200px',
                   backgroundImage: item.imageUrl ? `url(${item.imageUrl})` : 'linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%)',

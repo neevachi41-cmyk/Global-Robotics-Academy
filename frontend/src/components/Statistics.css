@@ -1,7 +1,8 @@
 .statistics-section {
   background-color: #E3F2FD;
-  padding: 60px 20px;
-  min-height: 100vh;
+  padding: clamp(40px, 6vh, 60px) 20px;
+  min-height: calc(100dvh - clamp(60px, 8vh, 70px));
+  height: auto;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -96,6 +97,7 @@
   }
 
   .statistics-section {
+    min-height: auto;
     padding: 40px 16px;
   }
 }

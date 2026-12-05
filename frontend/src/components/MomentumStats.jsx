@@ -8,13 +8,8 @@ const MomentumStats = () => {
       id="momentum"
       style={{
         backgroundColor: '#E3F2FD',
-        padding: 'clamp(40px, 8vw, 80px) 0',
         position: 'relative',
-        overflow: 'hidden',
-        minHeight: 'auto',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'center'
+        overflow: 'hidden'
       }}
     >
       {/* Decorative elements */}
@@ -50,17 +45,10 @@ const MomentumStats = () => {
         pointerEvents: 'none'
       }} />
       
-      <div className="wrap" style={{ height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-start' }}>
-        <div className="content-wrapper" style={{ 
-          display: 'grid', 
-          gridTemplateColumns: '1fr 1.5fr', 
-          gap: 'clamp(30px, 5vw, 60px)',
-          alignItems: 'stretch',
-          minHeight: 'auto',
-          maxHeight: 'calc(100vh - clamp(100px, 15vw, 160px))'
-        }}>
-          <div style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
-            <div className="momentum-header" style={{ marginBottom: 'clamp(30px, 5vw, 50px)' }}>
+      <div className="wrap" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+        <div className="content-wrapper">
+          <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+            <div className="momentum-header" style={{ marginBottom: 'clamp(20px, 3vw, 36px)' }}>
               <h2 style={{ 
                 color: '#12181c', 
                 fontSize: 'var(--font-size-4xl)', 
@@ -213,14 +201,7 @@ const MomentumStats = () => {
             </div>
           </div>
 
-          <div className="slideshow-wrapper" style={{ 
-            display: 'flex', 
-            justifyContent: 'center',
-            alignItems: 'stretch',
-            position: 'relative',
-            height: '100%',
-            marginTop: 'clamp(20px, 4vw, 40px)'
-          }}>
+          <div className="slideshow-wrapper">
             <div className="hero-card" style={{ 
               width: '100%', 
               borderRadius: '20px', 

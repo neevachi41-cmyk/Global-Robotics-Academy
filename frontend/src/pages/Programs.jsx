@@ -104,8 +104,9 @@ const Programs = () => {
   return (
     <div className="page">
       {/* Hero Section */}
-      <section className="programs-hero" data-section="hero" style={{ paddingLeft: 'clamp(16px, 3vw, 40px)', paddingRight: '0' }}>
-        <div className={`programs-hero-content ${visibleSections.has('hero') ? 'visible' : ''}`} style={{ marginLeft: '0', maxWidth: '100%' }}>
+      <section className="programs-hero" data-section="hero">
+        <div className="wrap">
+          <div className={`programs-hero-content ${visibleSections.has('hero') ? 'visible' : ''}`} style={{ marginLeft: '0', maxWidth: '100%' }}>
           <h1>Competition-Ready<br/><span className="accent">Training Pathways</span></h1>
           <p className="lede">
             Specialized programs designed to transform students into competition-ready innovators. From foundational skills to advanced competition strategies.
@@ -123,6 +124,7 @@ const Programs = () => {
               <div className="stat-number">100+</div>
               <div className="stat-label">Competition Wins</div>
             </div>
+          </div>
           </div>
         </div>
       </section>
@@ -276,22 +278,24 @@ const Programs = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="programs-cta-section" data-section="cta" style={{ paddingLeft: 'clamp(16px, 3vw, 40px)', paddingRight: '0' }}>
-        <div className={`cta-content ${visibleSections.has('cta') ? 'visible' : ''}`} style={{
-          textAlign: 'left',
-          border: '2px solid #0096B9',
-          borderRadius: '12px',
-          padding: 'clamp(24px, 4vw, 40px)',
-          backgroundColor: '#fff',
-          marginLeft: '0',
-          marginRight: 'auto',
-          maxWidth: '100%'
-        }}>
-          <h2>From<br/>Classroom<br/>to<br/>Competition.</h2>
-          <p>Global Robotics Academy prepares students for national and international robotics, STEM, AI, coding, innovation and technology competitions.</p>
-          <div className="cta-buttons" style={{ justifyContent: 'flex-start' }}>
-            <Link className="btn" to="/login">Start Your Competition Journey ↗</Link>
-            <Link className="btn outline" to="/competitions">Explore Competitions</Link>
+      <section className="programs-cta-section" data-section="cta">
+        <div className="wrap">
+          <div className={`cta-content ${visibleSections.has('cta') ? 'visible' : ''}`} style={{
+            textAlign: 'left',
+            border: '2px solid #0096B9',
+            borderRadius: '12px',
+            padding: 'clamp(24px, 4vw, 40px)',
+            backgroundColor: '#fff',
+            marginLeft: '0',
+            marginRight: 'auto',
+            maxWidth: '100%'
+          }}>
+            <h2>From<br/>Classroom<br/>to<br/>Competition.</h2>
+            <p>Global Robotics Academy prepares students for national and international robotics, STEM, AI, coding, innovation and technology competitions.</p>
+            <div className="cta-buttons" style={{ justifyContent: 'flex-start' }}>
+              <Link className="btn" to="/login">Start Your Competition Journey ↗</Link>
+              <Link className="btn outline" to="/competitions">Explore Competitions</Link>
+            </div>
           </div>
         </div>
       </section>
