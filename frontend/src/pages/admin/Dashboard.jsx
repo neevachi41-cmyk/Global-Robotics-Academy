@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { getDashboardStats } from '../../services/adminService';
 import './Dashboard.css';
 
@@ -62,18 +63,18 @@ const Dashboard = () => {
       <div className="dashboard-actions">
         <h3>Quick Actions</h3>
         <div className="action-buttons">
-          <a href="/admin/competitions" className="action-btn">
+          <Link to="/admin/competitions" className="action-btn">
             <span>➕</span> Add Competition
-          </a>
-          <a href="/admin/programs" className="action-btn">
+          </Link>
+          <Link to="/admin/programs" className="action-btn">
             <span>➕</span> Add Program
-          </a>
-          <a href="/admin/teams" className="action-btn">
+          </Link>
+          <Link to="/admin/teams" className="action-btn">
             <span>➕</span> Add Team
-          </a>
-          <a href="/admin/gallery" className="action-btn">
+          </Link>
+          <Link to="/admin/gallery" className="action-btn">
             <span>➕</span> Add Gallery Item
-          </a>
+          </Link>
         </div>
       </div>
 

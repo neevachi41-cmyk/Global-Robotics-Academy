@@ -8,10 +8,10 @@ const MomentumStats = () => {
       id="momentum"
       style={{
         backgroundColor: '#E3F2FD',
-        padding: 'clamp(30px, 5vw, 60px) 0',
+        padding: 'clamp(40px, 8vw, 80px) 0',
         position: 'relative',
         overflow: 'hidden',
-        minHeight: '100vh',
+        minHeight: 'auto',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'center'
@@ -209,39 +209,7 @@ const MomentumStats = () => {
                 }}>Competition Participations</div>
               </div>
               
-              <div className="stat-item" style={{ 
-                display: 'flex',
-                alignItems: 'center',
-                padding: 'clamp(12px, 2vw, 18px) clamp(14px, 2.5vw, 20px)',
-                background: '#ffffff',
-                borderRadius: 'clamp(8px, 1.5vw, 12px)',
-                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.06)',
-                gap: 'clamp(12px, 2vw, 20px)'
-              }}>
-                <div className="stat-number" style={{ 
-                  fontSize: 'var(--font-size-xl)', 
-                  fontWeight: '800', 
-                  color: '#0096B9', 
-                  lineHeight: '1',
-                  minWidth: 'clamp(50px, 8vw, 80px)',
-                  textAlign: 'left'
-                }}>4+</div>
-                <div style={{ 
-                  width: '1px', 
-                  height: '30px', 
-                  background: '#E3E1DA',
-                  flexShrink: 0
-                }} />
-                <div className="stat-label" style={{ 
-                  fontSize: 'var(--font-size-xs)', 
-                  color: '#5a6067', 
-                  fontWeight: '600', 
-                  lineHeight: '1.3',
-                  textTransform: 'uppercase',
-                  letterSpacing: '0.08em',
-                  flex: 1
-                }}>Industry Partners</div>
-              </div>
+
             </div>
           </div>
 

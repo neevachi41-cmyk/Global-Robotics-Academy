@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const PartnerBand = () => {
   const competitions = [
@@ -56,7 +57,7 @@ const PartnerBand = () => {
             lineHeight: '1.1',
             marginBottom: 'clamp(16px, 2.5vw, 24px)'
           }}>Build a Competition-Ready<br/><span className="teal" style={{ color: '#0096B9' }}>Robotics Culture.</span></h2>
-          <a className="btn" href="#contact" style={{ backgroundColor: '#0096B9', color: '#FFFFFF', display: 'inline-block', marginTop: 'clamp(16px, 2.5vw, 20px)' }}>Partner With Us ↗</a>
+          <Link className="btn" to="/contact" style={{ backgroundColor: '#0096B9', color: '#FFFFFF', display: 'inline-block', marginTop: 'clamp(16px, 2.5vw, 20px)' }}>Partner With Us ↗</Link>
         </div>
         
         <div style={{ 

@@ -12,13 +12,34 @@ const Navbar = () => {
       const auth = localStorage.getItem('isAuthenticated');
       setIsAuthenticated(auth === 'true');
     };
-    
+
     checkAuth();
-    
+
     // Listen for storage changes (for multi-tab support)
     window.addEventListener('storage', checkAuth);
     return () => window.removeEventListener('storage', checkAuth);
   }, []);
+
+  // Close menu when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (isMobileMenuOpen && !event.target.closest('.nav')) {
+        setIsMobileMenuOpen(false);
+      }
+    };
+
+    if (isMobileMenuOpen) {
+      document.addEventListener('mousedown', handleClickOutside);
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.body.style.overflow = 'unset';
+    };
+  }, [isMobileMenuOpen]);
 
   const isActive = (path) => {
     return location.pathname === path;
@@ -46,15 +67,16 @@ const Navbar = () => {
       <div className="nav-inner">
         <div className="logo">
           <Link to="/" onClick={closeMobileMenu}>
-            <img src="logo.png" alt="Global Robotics Academy" className="logo-image" />
+            <img src="/logo.png" alt="Global Robotics Academy" className="logo-image" />
           </Link>
         </div>
-        
+
         {/* Mobile menu button */}
-        <button 
+        <button
           className={`mobile-menu-btn ${isMobileMenuOpen ? 'open' : ''}`}
           onClick={toggleMobileMenu}
           aria-label="Toggle menu"
+          aria-expanded={isMobileMenuOpen}
         >
           <span></span>
           <span></span>
@@ -79,7 +101,7 @@ const Navbar = () => {
             )}
           </div>
         </nav>
-        
+
         {/* Desktop auth button */}
         <div className="desktop-auth">
           {isAuthenticated ? (

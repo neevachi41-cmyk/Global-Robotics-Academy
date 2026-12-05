@@ -62,11 +62,11 @@ const Competitions = ({ showAllCompetitions = false }) => {
 
   return (
     <section className="competitions" id="competitions" style={{ 
-      minHeight: '100vh',
+      minHeight: 'auto',
       display: 'flex',
       flexDirection: 'column',
       justifyContent: 'center',
-      padding: '40px 0'
+      padding: 'clamp(40px, 8vw, 80px) 0'
     }}>
       <div className="wrap" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
         <div className="competitions-layout" style={{ display: 'flex', flexDirection: 'column', gap: 'clamp(30px, 5vw, 60px)' }}>

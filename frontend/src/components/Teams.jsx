@@ -202,7 +202,7 @@ const Teams = ({ showAll = false }) => {
             marginBottom: 'clamp(16px, 2.5vw, 24px)'
           }}>We Don't<br/>Just Train<br/>Students.<br/><span className="orange" style={{ color: '#0096B9' }}>We Build<br/>Teams.</span></h2>
           <p className="lede" style={{ fontSize: 'var(--font-size-base)', lineHeight: '1.6', color: '#5a6067' }}>Global Robotics Academy provides the training ecosystem behind student-led robotics teams participating in different technology competitions.</p>
-          <a className="btn outline" href="#contact">Build Your Team ↗</a>
+          <Link className="btn outline" to="/contact">Build Your Team ↗</Link>
         </div>
         <div className={`teams-cards-grid ${isTeamsPage ? 'three-columns' : ''}`}>
           {displayTeams.map((team, index) => (

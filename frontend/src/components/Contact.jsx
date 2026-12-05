@@ -48,12 +48,12 @@ const Contact = () => {
 
   return (
     <section className="contact" id="contact" style={{ 
-      minHeight: '100vh',
-      maxHeight: '100vh',
+      minHeight: 'auto',
+      maxHeight: 'none',
       display: 'flex',
       flexDirection: 'column',
       justifyContent: 'center',
-      padding: '40px 0'
+      padding: 'clamp(40px, 8vw, 80px) 0'
     }}>
       <div className="wrap" style={{ height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
         <div className="contact-form-container">
